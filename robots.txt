@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laxmir2503.github.io/Portfolio/sitemap.xml
